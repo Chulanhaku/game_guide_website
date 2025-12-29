@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: game_guide
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: game_guide  # 你的数据库名，自定义
+      # 如果有用户名密码：
+      # username: yourUser
+      # password: yourPassword
+      # authentication-database: admin
+
+server:
+  port: 8081  
